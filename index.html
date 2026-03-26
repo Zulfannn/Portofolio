@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio – Muhamad Zulfan Hamdi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent: #ffb100;
+      --accent2: #ff8c00;
+      --bg: #0d0d0d;
+      --card-bg: #151515;
+      --text-muted: #c7c7c7;
+      --radius: 14px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body { background: var(--bg); color: white; line-height: 1.6; }
+
+    header {
+      padding: 20px 40px;
+      background: #111;
+      border-bottom: 1px solid #222;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 24px;
+      font-weight: 900;
+      color: var(--accent);
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    nav a:hover { color: var(--accent); }
+
+    .container { max-width: 1100px; margin: auto; padding: 28px; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: 40px;
+      padding-top: 20px;
+      min-height: 70vh;
+    }
+    @media(max-width: 900px) { .hero { grid-template-columns: 1fr; } }
+
+    .tag {
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      padding: 6px 12px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #000;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .hero h1 { font-size: 40px; font-weight: 900; margin-bottom: 10px; line-height: 1.1; }
+    .hero p { color: var(--text-muted); }
+
+    .btn {
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      display: inline-block;
+      text-decoration: none;
+      cursor: pointer;
+      margin-right: 10px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      color: #000;
+    }
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.1);
+      color: var(--text-muted);
+    }
+
+    .profile-card {
+      background: var(--card-bg);
+      padding: 20px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .avatar {
+      width: 100%;
+      height: 250px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #111;
+      margin-bottom: 12px;
+    }
+    .avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+    section {
+      max-width: 1100px;
+      margin: 60px auto;
+      scroll-margin-top: 90px;
+      padding: 0 30px;
+    }
+
+    section h3 {
+      font-size: 26px;
+      font-weight: 900;
+      margin-bottom: 10px;
+      border-left: 5px solid var(--accent);
+      padding-left: 12px;
+    }
+
+    .lead {
+      color: var(--text-muted);
+      margin-bottom: 25px;
+      max-width: 75ch;
+    }
+
+    .card {
+      background: var(--card-bg);
+      padding: 20px;
+      border-radius: var(--radius);
+      border: 1px solid #222;
+      margin-bottom: 20px;
+    }
+
+    .timeline-title {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .tags {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .tag-sm, .tag {
+      padding: 6px 12px;
+      background: #222;
+      border-radius: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+      border: 1px solid #333;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+    @media(max-width:800px) { .contact-grid { grid-template-columns: 1fr; } }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      background: #111;
+      border: 1px solid #222;
+      border-radius: 10px;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: var(--text-muted);
+      margin-top: 40px;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>ZULFAN</h1>
+  <nav>
+    <a href="#about">Tentang</a>
+    <a href="#education">Pendidikan</a>
+    <a href="#experience">Pengalaman</a>
+    <a href="#projects">Proyek</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+</header>
+
+<div class="container">
+  <main class="hero" id="home">
+
+    <div>
+      <div class="tag">Web Developer & Prompt Enginer</div>
+
+      <h1>Halo, saya <span style="color:var(--accent)">Muhamad Zulfan Hamdi</span></h1>
+
+      <p>Lulusan S1 Informatika dengan pengalaman pengembangan website, instalasi software, dan penerapan AI generatif.</p>
+
+      <div style="margin-top:16px">
+        <a class="btn btn-primary" href="#projects">Lihat Proyek</a>
+        <a class="btn btn-ghost" href="#contact">Hubungi</a>
+      </div>
+
+      <p style="margin-top:20px;color:var(--text-muted);font-size:14px">
+        Ampelgading, Pemalang • Siap Freelance / Full-time
+      </p>
+    </div>
+
+    <aside class="profile-card">
+      <div class="avatar">
+        <img src="image/zulfan.jpg" alt="Foto Profil">
+      </div>
+
+      <strong style="font-size:18px">Muhamad Zulfan Hamdi</strong>
+      <p style="color:var(--text-muted);margin:4px 0 14px;font-size:14px">
+        Web Developer • Prompt Enginer
+      </p>
+
+      <p style="font-size:14px;color:var(--text-muted)">
+        <b>Fresh Graduate</b>
+      </p>
+    </aside>
+
+  </main>
+</div>
+
+<section id="about">
+  <h3>Tentang Saya</h3>
+  <p class="lead">Saya memiliki ketertarikan pada web development dan AI generatif untuk pembuatan konten multimedia.</p>
+
+  <h4>Keahlian Teknis</h4>
+  <div class="tags">
+    <div class="tag">HTML</div>
+    <div class="tag">CSS</div>
+    <div class="tag">PHP Dasar</div>
+    <div class="tag">AI Tools</div>
+    <div class="tag">Instalasi Software</div>
+    <div class="tag">Microsoft Office</div>
+  </div>
+
+  <h4 style="margin-top:20px">Soft Skill</h4>
+  <div class="tags">
+    <div class="tag">Disiplin</div>
+    <div class="tag">Komunikasi Baik</div>
+    <div class="tag">Kerja Sama Tim</div>
+    <div class="tag">Adaptif</div>
+    <div class="tag">Teliti</div>
+  </div>
+</section>
+
+<section id="education">
+  <h3>Pendidikan</h3>
+
+  <div class="card">
+    <h4 class="timeline-title">S1 Informatika – ITS NU Pekalongan (2021–2025)</h4>
+    <p>IPK: 3.77 / 4.00</p>
+    <p><b>Judul Skripsi:</b> <i>Implementasi Sistem Pendukung Keputusan Penerima Bantuan Sosial Menggunakan Metode Simple Additive Weighting (SAW) Studi Kasus Kantor Desa Kemuning Kecamatan Ampelgading Kabupaten Pemalang.</i></p>
+  </div>
+
+  <div class="card"><h4 class="timeline-title">SMK NU Bodeh – TKJ (2018–2021)</h4></div>
+  <div class="card"><h4 class="timeline-title">MTs Nurul Huda Karangtalok (2015–2018)</h4></div>
+  <div class="card"><h4 class="timeline-title">SDN 01 Kemuning (2009–2015)</h4></div>
+</section>
+
+<section id="experience">
+  <h3>Pengalaman</h3>
+  <div class="card">
+  <h4 class="timeline-title">Dinas Kepemudaan, Olahraga dan Pariwisata Kab. Pekalongan (2024)</h4>
+  <p><b>Peran:</b> Content Specialist AI - Intern</p>
+
+  <ul>
+    <li>Membuat konten digital menggunakan AI generatif (gambar & video)</li>
+    <li>Melakukan dokumentasi kegiatan dinas</li>
+    <li>Menggunakan tools AI untuk meningkatkan efisiensi pembuatan konten</li>
+  </ul>
+</div>
+
+ <div class="card">
+  <h4 class="timeline-title">LPK-LKP Dewa Komputer (2024)</h4>
+  <p><b>Peran:</b> Web Developer - Intern</p>
+
+  <ul>
+    <li>Mengembangkan website company profile</li>
+    <li>Desain halaman pelatihan</li>
+    <li>Layout responsif</li>
+  </ul>
+
+  <div style="margin-top:15px;">
+    <a href="https://www.instagram.com/pkl_lpkdewacomputer_itsnu/" 
+       target="_blank" 
+       class="btn btn-ghost">
+       Lihat Kegiatan 
+    </a>
+  </div>
+</div>
+
+
+  <div class="card">
+    <h4 class="timeline-title">Galeri Komputer (2019)</h4>
+    <p><b>Peran:</b> Teknisi - Intern</p>
+    <ul>
+      <li>Instalasi OS & aplikasi</li>
+      <li>Optimasi laptop</li>
+      <li>Konfigurasi pengguna</li>
+    </ul>
+  </div>
+
+ <div class="card">
+  <h4 class="timeline-title">BLK Pekalongan (2025)</h4>
+  <p><b>Pelatihan:</b> Pengoperasian Tools Generative AI untuk Konten Digital dan Bisnis </p>
+
+  <ul>
+    <li>AI Content Creation</li>
+    <li>ChatBot</li>
+    <li>Website Generative</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h3>Proyek</h3>
+
+  <div class="card">
+    <h4>Website Company Profile</h4>
+    <p>Website untuk LPK-LKP Dewa Komputer.</p>
+    <div class="tags"><div class="tag-sm">HTML</div><div class="tag-sm">CSS</div><div class="tag-sm">JavaScript</div></div>
+  </div>
+
+  <div class="card">
+  <h4>Website Profile Desa Timbangsari</h4>
+  <p>Website profil desa yang menampilkan informasi desa, potensi, dan layanan masyarakat.</p>
+
+  <div class="tags">
+    <div class="tag-sm">HTML</div>
+    <div class="tag-sm">CSS</div>
+    <div class="tag-sm">JavaScript</div>
+  </div>
+
+  <div style="margin-top:15px;">
+    <a href="https://zulfannn.github.io/timbangsari.github.io/" 
+       target="_blank" 
+       class="btn btn-ghost" >
+       Kunjungi Website
+    </a>
+  </div>
+</div>
+
+
+  <div class="card">
+    <h4>SPK Bantuan Sosial (SAW)</h4>
+    <p>Proyek skripsi berbasis PHP & MySQL.</p>
+    <div class="tags"><div class="tag-sm">PHP</div><div class="tag-sm">MySQL</div></div>
+  </div>
+
+  <div class="card"><h4>Instalasi & Optimasi Sistem</h4></div>
+  
+  <div class="card">
+  <h4>AI Content Creation</h4>
+  <p>Proyek pembuatan konten menggunakan AI generatif (visual & video).</p>
+
+  <div class="tags">
+    <div class="tag-sm">AI Tools</div>
+    <div class="tag-sm">Content Creation</div>
+    <div class="tag-sm">Instagram Reel</div>
+  </div>
+
+  <div style="margin-top:15px; display:flex; flex-direction:column; gap:10px;">
+    
+    <a href="https://www.instagram.com/reel/DSB4zTwE507/?utm_source=ig_web_button_share_sheet&igsh=MzRlODBiNWFlZA==" 
+       target="_blank" 
+       class="btn btn-ghost">
+       Lihat Content
+    </a>
+
+    <a href="https://www.instagram.com/reel/DRcP1cOEqtJ/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" 
+       target="_blank" 
+       class="btn btn-ghost">
+       Lihat Content
+    </a>
+
+  </div>
+</div>
+
+</section>
+
+<section id="contact">
+  <h3>Kontak</h3>
+  <p class="lead">Hubungi saya untuk kerja sama atau pembuatan website.</p>
+
+  <div class="contact-grid">
+
+    <!-- FORM WA -->
+    <form class="card" id="contactForm" onsubmit="kirimWA(event)">
+      <label>Nama</label>
+      <input id="nama" placeholder="Nama Anda" required>
+
+      <label style="margin-top:10px">Email</label>
+      <input id="email" type="email" placeholder="email@contoh.com" required>
+
+      <label style=""margin-top:10px">Pesan</label>
+      <textarea id="pesan" rows="5" placeholder="Tulis pesan..." required></textarea>
+
+      <button type="submit" class="btn btn-primary" style="margin-top:12px;width:100%">
+        Kirim Pesan
+      </button>
+    </form>
+
+    <!-- INFO KONTAK -->
+    <div class="card" style="background:#111;padding:28px;font-size:15px">
+      <div style="margin-bottom:18px;">
+        <div style="font-weight:700">Email</div>
+        <div style="color:var(--text-muted)">zulfanhamdi07@gmail.com</div>
+      </div>
+
+      <div style="margin-bottom:18px;">
+        <div style="font-weight:700">Telepon</div>
+        <div style="color:var(--text-muted)">+62 858-6852-8039</div>
+      </div>
+
+      <div style="margin-bottom:18px;">
+        <div style="font-weight:700">Alamat</div>
+        <div style="color:var(--text-muted)">Ampelgading, Pemalang</div>
+      </div>
+
+     <div style="margin-bottom:18px;">
+  <div style="font-weight:700">Media Sosial</div>
+
+  <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap;">
+    
+    <a href="https://www.linkedin.com/in/muhamad-zulfan-hamdi-26aba6337/" 
+       target="_blank" 
+       class="btn btn-primary" 
+       style="color:#000">
+       LinkedIn
+    </a>
+
+    <a href="https://www.instagram.com/zlfnhmdi/" 
+       target="_blank" 
+       class="btn btn-primary">
+       Instagram
+    </a>
+
+  </div>
+</div>
+
+
+      <div style="margin-top:25px;display:flex;gap:10px;">
+        <a href="https://wa.me/6285868528039" class="btn btn-primary" style="color:#000">WhatsApp</a>
+        <a href="mailto:zulfanhamdi07@gmail.com" class="btn btn-primary">Email</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Muhamad Zulfan Hamdi •  Portfolio
+</footer>
+
+<script>
+  document.getElementById("year").innerText = new Date().getFullYear();
+</script>
+
+<!-- SCRIPT KIRIM KE WHATSAPP -->
+<script>
+function kirimWA(event) {
+    event.preventDefault();
+
+    let nama = document.getElementById("nama").value;
+    let email = document.getElementById("email").value;
+    let pesan = document.getElementById("pesan").value;
+
+    let nomor = "6285868528039"; // Nomor WA kamu
+
+    let teks = `
+Halo, saya ingin menghubungi Anda:
+
+Nama: ${nama}
+Email: ${email}
+Pesan:
+${pesan}
+`;
+
+    let url = `https://wa.me/${nomor}?text=${encodeURIComponent(teks)}`;
+
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
